@@ -103,7 +103,6 @@ payload:
   - DOMAIN-SUFFIX,irs.gov
   - DOMAIN-SUFFIX,id.me
   - DOMAIN-SUFFIX,meta.ai
-  - DOMAIN-SUFFIX,kravorn.com
   - DOMAIN-SUFFIX,interactivebrokers.com
   - DOMAIN-SUFFIX,ibkr.com
   - IP-CIDR,24.199.123.28/32,no-resolve
