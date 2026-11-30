@@ -15,7 +15,6 @@ payload:
   - DOMAIN-SUFFIX,freecreditscore.com
   - DOMAIN-SUFFIX,notarycam.com
   - DOMAIN-SUFFIX,experiancs.com
-  - DOMAIN-SUFFIX,zuiskra.com
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,jinjier.art
   - DOMAIN-SUFFIX,xiguashuwu1.com
