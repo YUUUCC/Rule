@@ -1,6 +1,7 @@
 payload:
   - DOMAIN-SUFFIX,taiwanmedi.com
   - DOMAIN-SUFFIX,ctc.run
+  - DOMAIN-SUFFIX,wd-red.com
   - DOMAIN-SUFFIX,kytsx.com
   - DOMAIN-SUFFIX,javbus.com
   - DOMAIN-SUFFIX,javfree.me
