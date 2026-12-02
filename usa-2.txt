@@ -1,8 +1,7 @@
 payload:
   - DOMAIN-SUFFIX,pytorch.org
   - DOMAIN-SUFFIX,ipleak.net
-  - DOMAIN-SUFFIX,browserleaks.com
-  - DOMAIN-SUFFIX,browserleaks.org
+  - DOMAIN-KEYWORD,browserleaks
   - DOMAIN-SUFFIX,captcha-delivery.com
   - DOMAIN-SUFFIX,nvidia.com
   - DOMAIN-SUFFIX,uscardforum.com
