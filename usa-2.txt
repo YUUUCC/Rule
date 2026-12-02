@@ -1,5 +1,6 @@
 payload:
   - DOMAIN-SUFFIX,pytorch.org
+  - DOMAIN-SUFFIX,ipleak.net
   - DOMAIN-SUFFIX,captcha-delivery.com
   - DOMAIN-SUFFIX,nvidia.com
   - DOMAIN-SUFFIX,uscardforum.com
