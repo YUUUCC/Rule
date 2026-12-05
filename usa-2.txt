@@ -64,7 +64,6 @@ payload:
   - DOMAIN-SUFFIX,tktube.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
   - DOMAIN-SUFFIX,paperswithcode.com
-  - DOMAIN-SUFFIX,doi.org
   - DOMAIN-SUFFIX,bluestacks.com
   - DOMAIN-SUFFIX,qbittorrent.org
   - DOMAIN-SUFFIX,acg.rip
