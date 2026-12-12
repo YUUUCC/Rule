@@ -105,6 +105,8 @@ payload:
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,interactivebrokers.com
   - DOMAIN-SUFFIX,ibkr.com
+  - DOMAIN-KEYWORD,schwab
+  - DOMAIN-SUFFIX,wallst.com
   - DOMAIN-SUFFIX,schwab.com
   - DOMAIN-SUFFIX,schwabcdn.com
   - DOMAIN-SUFFIX,schwab.net
