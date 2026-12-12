@@ -105,6 +105,45 @@ payload:
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,interactivebrokers.com
   - DOMAIN-SUFFIX,ibkr.com
+  - DOMAIN-SUFFIX,schwab.com
+  - DOMAIN-SUFFIX,schwabcdn.com
+  - DOMAIN-SUFFIX,schwab.net
+  - DOMAIN-SUFFIX,schwabapi.com
+  - DOMAIN-SUFFIX,aboutschwab.com
+  - DOMAIN-SUFFIX,schwab.com.hk
+  - DOMAIN-SUFFIX,schwab.co.uk
+  - DOMAIN-SUFFIX,schwab.com.sg
+  - DOMAIN-SUFFIX,schwab.com.cn
+  - DOMAIN-SUFFIX,schwaballiance.com
+  - DOMAIN-SUFFIX,schwabmoneywise.com
+  - DOMAIN-SUFFIX,schwabassetmanagement.com
+  - DOMAIN-SUFFIX,schwabcharitable.org
+  - DOMAIN-SUFFIX,schwabcharitable.net
+  - DOMAIN-SUFFIX,schwabplan.com
+  - DOMAIN-SUFFIX,schwabinstitutional.com
+  - DOMAIN-SUFFIX,schwabadvisorcenter.com
+  - DOMAIN-SUFFIX,schwabriaconnect.com
+  - DOMAIN-SUFFIX,schwabmacentral.com
+  - DOMAIN-SUFFIX,schwabretirementcenter.com
+  - DOMAIN-SUFFIX,schwabtrustbankfunds.com
+  - DOMAIN-SUFFIX,tdameritrade.com
+  - DOMAIN-SUFFIX,tdainstitutional.com
+  - DOMAIN-SUFFIX,thinkorswim.com
+  - DOMAIN-SUFFIX,tos.mx
+  - DOMAIN-SUFFIX,schwabnetwork.com
+  - DOMAIN-SUFFIX,schwabjobs.com
+  - DOMAIN-SUFFIX,schwabfoundation.org
+  - DOMAIN-SUFFIX,schwabintelligenttechnologies.com
+  - DOMAIN-SUFFIX,schwabintelligentintegration.com
+  - DOMAIN-SUFFIX,schwabsavingsfundamentals.com
+  - DOMAIN-SUFFIX,schwabevents.com
+  - DOMAIN-SUFFIX,schwabfranchise.com
+  - DOMAIN-SUFFIX,schwabfranchisecandidate.com
+  - DOMAIN-SUFFIX,schwabimg.com
+  - DOMAIN-SUFFIX,schwabpt.com
+  - DOMAIN-SUFFIX,dafgiving360.org
+  - IP-CIDR,74.114.36.0/22,no-resolve
+  - IP-CIDR,162.93.0.0/16,no-resolve
   - IP-CIDR,24.199.123.28/32,no-resolve
   - IP-CIDR,64.23.132.171/32,no-resolve
   - IP-CIDR,160.79.104.0/21,no-resolve
