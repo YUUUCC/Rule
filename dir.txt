@@ -1,6 +1,5 @@
 payload:
   - DOMAIN,clash.razord.top
-  - DOMAIN,Dytts.tapfogdy.cyou
   - DOMAIN,local.adguard.org
   - DOMAIN,yacd.haishan.me
   - DOMAIN-SUFFIX,easyscholar.cc
@@ -17,8 +16,6 @@ payload:
   - DOMAIN-SUFFIX,uptodate.com
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,bilivideo.com
-  - DOMAIN-KEYWORD,cloudflare
-  - DOMAIN-SUFFIX,cloudflare.com
   - SRC-IP-CIDR,192.168.100.50/32
   - DOMAIN-SUFFIX,seetacloud.com
   - DOMAIN-SUFFIX,cell.com
