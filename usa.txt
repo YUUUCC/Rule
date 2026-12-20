@@ -168,6 +168,7 @@ payload:
   - DOMAIN-SUFFIX,schwabimg.com
   - DOMAIN-SUFFIX,schwabpt.com
   - DOMAIN-SUFFIX,dafgiving360.org
+  - DOMAIN-SUFFIX,openevidence.com
   - IP-CIDR,74.114.36.0/22,no-resolve
   - IP-CIDR,162.93.0.0/16,no-resolve
   - IP-CIDR,24.199.123.28/32,no-resolve
