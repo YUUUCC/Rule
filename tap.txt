@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,javfree.me
   - DOMAIN-SUFFIX,jable.tv
   - DOMAIN-SUFFIX,missav.ws
+  - DOMAIN-KEYWORD,dl-a10b-
   - DOMAIN-SUFFIX,surrit.com
   - DOMAIN-SUFFIX,javdb.com
   - DOMAIN-SUFFIX,06se.com
