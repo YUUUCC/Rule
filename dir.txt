@@ -19,7 +19,6 @@ payload:
   - SRC-IP-CIDR,192.168.100.50/32
   - DOMAIN-SUFFIX,seetacloud.com
   - DOMAIN-SUFFIX,cell.com
-  - DOMAIN-KEYWORD,dl-a10b-
   - DOMAIN-SUFFIX,appsflayer.com
   - DOMAIN-SUFFIX,binance.cloud
   - DOMAIN-SUFFIX,binance.com
