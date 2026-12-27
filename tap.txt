@@ -16,7 +16,9 @@ payload:
   - DOMAIN-SUFFIX,hub5pnc.sandai.net
   - DOMAIN-SUFFIX,hub5pr.v6.phub.sandai.net
   - DOMAIN-SUFFIX,hubciddata.sandai.net
+  - DOMAIN-SUFFIX,pikpak.io
   - DOMAIN-KEYWORD,mypikpak
+  - DOMAIN-KEYWORD,pikpak
   - DOMAIN-KEYWORD,dl-a10b-
   - DOMAIN-KEYWORD,dl-z01a-
   - DOMAIN-SUFFIX,surrit.com
