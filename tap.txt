@@ -9,6 +9,7 @@ payload:
   - DOMAIN-SUFFIX,javbus.com
   - DOMAIN-SUFFIX,javfree.me
   - DOMAIN-SUFFIX,jable.tv
+  - DOMAIN-SUFFIX,apqz.com
   - DOMAIN-SUFFIX,missav.ws
   - DOMAIN-SUFFIX,dlandroid.rcv.sandai.net
   - DOMAIN-SUFFIX,hub5idx.v6.shub.sandai.net
